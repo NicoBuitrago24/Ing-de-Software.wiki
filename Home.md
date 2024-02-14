@@ -1,1 +1,5 @@
-Welcome to the Ing-de-Software wiki!
+### PROYECTO
+| Integrantes       | Rol                  |
+| -------------           | -------------  |
+| Nicolas Buitrago        | Desarrollador  |
+| Laura Juliana Alarcon   | Desarrolladora |
