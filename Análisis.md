@@ -1,2 +1,0 @@
-Modelo Conceptual
-* [**Requerimientos**](Requerimientos)
