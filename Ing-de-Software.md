@@ -1,5 +1,5 @@
 ### WIKI
 | Integrantes       | Rol                  |
 | -------------           | -------------  |
-| Nicolas Buitrago        | Administrador  |
-| Laura Valentina Alfonso | Colaborador    |
+| Nicolas Buitrago        | Desarrollador  |
+| Laura Juliana Alarcon   | Desarrolladora |
