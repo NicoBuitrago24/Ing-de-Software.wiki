@@ -1,5 +1,5 @@
 ### PROYECTO
-| Integrantes       | Rol                  |
+| Integrantes       |Correo| Rol                  |
 | -------------           | -------------  |
-| Nicolas Buitrago        | Desarrollador  |
-| Laura Juliana Alarcon   | Desarrolladora |
+| Nicolas Buitrago        |nbuitragob@ucentral.edu.co| Desarrollador  |
+| Laura Juliana Alarcon   ||Desarrolladora |
