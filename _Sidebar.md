@@ -7,3 +7,6 @@ Análisis
 * [**Casos de Uso**](Casos-Uso)
 * [**Historias de usuario**](Historias-Usuario)
 ---
+Diseño UML de la solución
+* [**Diseño UML de la solución**](Diseño-UMl-solución)
+---
