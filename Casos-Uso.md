@@ -1,6 +1,6 @@
 | ID CU| Caso de Uso |RQ Relacionado |
 | --- | --- | --- |
-| HU01 | Crear vivienda | RQ-01 |
+| HU01 | [**Crear vivienda**](Crear Vivienda)| RQ-01 |
 | HU02 | Ver información de la vivienda| RQ-01 |
 | HU03 | Agregar información a la vivienda | RQ-02,RQ-03, RQ-04 |
 | HU04 | Agregar fotos a la vivienda | RQ-05| 
