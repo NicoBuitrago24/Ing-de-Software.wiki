@@ -17,7 +17,7 @@
 | HU16 | Evaluar las caracteristicas de las viviendas| RQ-01 |
 | HU17 | Evaluar las tarifas de las viviendas| RQ-01 |
 | HU18 | Evaluar las ubicación de las viviendas| RQ-01 |
-| HU19| | Evaluar las tarifas de las viviendas| RQ-01 |
+| HU19| Evaluar las tarifas de las viviendas| RQ-01 |
 
 
 
