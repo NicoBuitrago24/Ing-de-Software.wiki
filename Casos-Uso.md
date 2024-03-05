@@ -10,8 +10,8 @@
 | [**HU08**](Hu08) | Validar Registro funcionario nuevo| RQ-09 |
 | [**HU09**](Hu09) | Ingresar al aplicativo | RQ-07 |
 | [**HU10**](Hu10) | Consultar viviendas creadas| RQ-01 |
-| [**HU11**](Hu11) | Crear funcionarios| RQ-10 |
-| [**HU12**](Hu12) | Crear Propietario| RQ-07 |
+| [**HU11**](Hu11) | Crear propietario| RQ-10 |
+| [**HU12**](Hu12) | Crear funcionario| RQ-07 |
 | [**HU13**](Hu13) | Evaluar el valor de los inmuebles creados| RQ-11 |
 | [**HU14**](Hu14) | Evaluar las tarifas de las viviendas| RQ-14, RQ 15 |
 | [**HU15**](Hu15) | Evaluar las caracteristicas de las viviendas| RQ-17 |
