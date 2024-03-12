@@ -11,7 +11,7 @@
 | [**HU13**](Hu13) | Evaluar el valor de los inmuebles creados| RQ-11 |
 | [**HU14**](Hu14) | Evaluar las tarifas de las viviendas| RQ-14, RQ 15 |
 | [**HU15**](Hu15) | Evaluar las caracteristicas de las viviendas| RQ-17 |
-| [**HU17**](Hu17) | Evaluar las ubicación de las viviendas| RQ-16 |
+| [**HU17**](Hu17) | Evaluar las ubicación de las viviendas| RQ-16, RQ-16 |
 | [**HU18**](Hu18)|  Realizar pago de las noches a hospedar en las viviendas| RQ-19 |
 | [**HU19**](Hu19)|  Verificar el  pago del cliente| RQ-20 |
 | [**HU20**](Hu20)|  Ver información de mis viviendas, (alquiler completados, pagos, reservas)| RQ-21 |
