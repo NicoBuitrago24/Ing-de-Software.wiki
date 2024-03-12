@@ -14,7 +14,7 @@
 | [**HU17**](Hu17) | Evaluar las ubicación de las viviendas| RQ-15, RQ-16 |
 | [**HU18**](Hu18)|  Realizar pago de las noches a hospedar en las viviendas| RQ-19 |
 | [**HU19**](Hu19)|  Verificar el  pago del cliente| RQ-20 |
-| [**HU20**](Hu20)|  Ver información de mis viviendas, (alquiler completados, pagos, reservas)| RQ-21 |
+| [**HU20**](Hu20)|  Ver información de las viviendas| RQ-21 |
 | [**HU21**](Hu21)|  Generar bono al propietario por alquileres completados con exito +10| RQ-22 |
 | [**HU22**](Hu22)|  Realizar el pago de la empresa al propietario| RQ-19 |
 | [**HU23**](Hu23)|  Validar como propietario los pagos por bonos recibidos | RQ-23 |
