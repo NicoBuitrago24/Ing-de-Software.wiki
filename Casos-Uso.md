@@ -6,7 +6,6 @@
 | [**HU04**](Hu04) | Agregar fotos a la vivienda | RQ-05| 
 | [**HU05**](Hu05) | Editar vivienda existente| RQ-07 |
 | [**HU08**](Hu08) | Validar Registro funcionario nuevo| RQ-09 |
-| [**HU10**](Hu10) | Consultar viviendas creadas| RQ-01 |
 | [**HU11**](Hu11) | Crear propietario| RQ-10 |
 | [**HU12**](Hu12) | Crear funcionario| RQ-07 |
 | [**HU13**](Hu13) | Evaluar el valor de los inmuebles creados| RQ-11 |
