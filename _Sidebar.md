@@ -7,8 +7,11 @@ Análisis
 * [**Casos de Uso**](Casos-Uso)
 * [**Historias de usuario**](Historias-Usuario)
 ---
-Diseño UML de la solución
-* [**Diseño UML de la solución**](Diseño-UMl-solución)
+Diseño
+* [**Diagrama de casos de uso **](Diagrama de casos de uso)
+* [**Diagrama de clases **](Diagrama de clases)
+* [**Diagrama de secuencias **](Diagrama de secuencias)
+* [**Diagrama de entidades relación **](Diagrama de entidades relación)
 ---
 Formatos
 * [**F01 Listado de Requerimientos**](Listado-de-requerimientos)
