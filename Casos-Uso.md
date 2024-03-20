@@ -1,5 +1,5 @@
 | ID CU| Caso de Uso |
-| --- | --- | --- |
+| --- | --- |
 | [**HU01**](Hu01) | Crear vivienda|
 | [**HU02**](Hu02) | Ver información de la vivienda|
 | [**HU03**](Hu03) | Agregar información a la vivienda|
