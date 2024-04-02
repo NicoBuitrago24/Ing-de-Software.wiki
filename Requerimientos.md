@@ -9,6 +9,5 @@
 |RQ-07| Generar automáticamente un bono para los propietarios después de cierto número de reservas realizadas por un cliente|
 
 
+[ACTA FIRMA DE REQUERIMIENTOS.pdf](https://github.com/NicoBuitrago24/Ing-de-Software/files/14841226/ACTA.FIRMA.DE.REQUERIMIENTOS.pdf)
 
-
-[ACTA (1).pdf](https://github.com/NicoBuitrago24/Ing-de-Software/files/14841199/ACTA.1.pdf)
