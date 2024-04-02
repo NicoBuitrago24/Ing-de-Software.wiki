@@ -1,6 +1,6 @@
 | Codigo | Descripción |
 | --- | --- | 
-| RQ01| Permitir a los propietarios agregar viviendas con detalles como ubicación, tipo de propiedad y característica|
+|RQ-01| Permitir a los propietarios agregar viviendas con detalles como ubicación, tipo de propiedad y característica|
 |RQ-02|Permitir a los propietarios agregar fotos de la propiedad|
 |RQ-03| Implementar autenticación para que los propietarios puedan administrar sus propiedades de manera segura|
 |RQ-04| Proporcionar a los funcionarios acceso para evaluar propiedades registradas y ajustar la capacidad de alojamiento según sea necesario|
