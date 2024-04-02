@@ -11,7 +11,6 @@
 | [**CU09**](Cu09) | Evaluar las tarifas de las viviendas| Media | 
 | [**CU10**](Cu10) | Evaluar las características de las viviendas| Media |
 | [**CU11**](Cu11) | Evaluar las ubicación de las viviendas| Baja |
-| [**CU12**](Cu12)|  Ver información de las viviendas| Media |
 
 
 
