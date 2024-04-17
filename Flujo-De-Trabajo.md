@@ -1,1 +1,1 @@
-![Flujo de trabajo](https://github.com/NicoBuitrago24/Ing-de-Software/assets/142688597/26ecefcd-4097-47d9-b9f4-04af86d65af5)
+![image](https://github.com/NicoBuitrago24/Ing-de-Software/assets/142688597/2cf9b665-6d88-48c7-9548-7e48c44877a1)
